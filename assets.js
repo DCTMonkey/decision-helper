@@ -1,0 +1,1 @@
+window.initialAssets = {"pointers": ["指針/圖片1.png", "指針/圖片2.png"], "dice": {"1": ["骰子/1.jpg"], "2": ["骰子/2.jpg"], "3": ["骰子/3.jpg"], "4": ["骰子/4.jpg"], "5": ["骰子/5.jpg"], "6": ["骰子/6.jpg"]}, "coin": {"heads": ["硬幣/正面.jpg"], "tails": ["硬幣/反面.jpg"]}};

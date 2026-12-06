@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>選擇困難終結者</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="logo" href="./"><span aria-hidden="true">✳</span> 選擇困難終結者</a></header>
+<main><div class="intro"><h1>選擇困難終結者</h1></div>
+<nav aria-label="選擇工具"><button class="tab active" data-mode="wheel" aria-pressed="true">◉ 隨機輪盤</button><button class="tab" data-mode="dice" aria-pressed="false">⚄ 投擲骰子</button><button class="tab" data-mode="coin" aria-pressed="false">◐ 擲硬幣</button></nav>
+<section class="workspace"><div class="play">
+<div id="wheel-stage" class="stage"><div class="wheel-wrap"><canvas id="wheel" width="800" height="800" aria-label="選項輪盤"></canvas><div class="wheel-hub" aria-hidden="true">✳</div><div class="pointer-anchor"><img id="pointer" alt="本次隨機圖片指針"><span class="pointer-tip" aria-hidden="true"></span></div></div></div>
+<div id="dice-stage" class="stage" hidden><div class="dice-scene"><div id="die" class="die"></div></div></div>
+<div id="coin-stage" class="stage" hidden><div class="coin-scene"><div id="coin" class="coin"><div class="coin-face front"><img id="heads" alt="正面：對"></div><div class="coin-face back"><img id="tails" alt="反面：錯"></div></div></div></div>
+<div class="result" aria-live="polite"><span id="result-caption">準備好了嗎？孩子們</span><strong id="result">臻的準備好了嗎???</strong></div><button id="go" class="primary">開轉！</button><p class="hint" id="hint">(不定期更新指針小夥伴)</p></div>
+<aside><div id="options-panel"><div class="aside-heading"><h2>放進你的選項</h2><span id="count">0 個</span></div><p>吃啥、去哪裡、要幹嘛、約ㄇ，都可以放這裡…<br></p><form id="add-form"><input id="new-option" maxlength="40" placeholder="例如：想不到這裡可以放啥先放素的東西" aria-label="新增選項" required><button aria-label="新增選項">＋</button></form><ul id="options"></ul><small>至少保留 2 個選項，最多 20 個。<br>選項會自動儲存在這台瀏覽器。</small></div>
+<div id="info-panel" hidden><h2 id="info-title"></h2><p id="info-copy"></p></div>
+<div class="asset-note"><details><summary>圖片素材</summary><p id="asset-status">正在讀取素材…</p><p>指針放入「指針」資料夾。<br>骰子用 1_新版.jpg 等檔名，或放入「骰子/1」到「骰子/6」子資料夾。<br>硬幣檔名需包含「正面」或「反面」，也可以放進同名子資料夾。<br>本機啟動後會自動讀取新增圖片。線上版會讀取已部署的圖片。</p></details></div></aside></section></main><script src="assets.js"></script><script src="app.js"></script></body></html>
